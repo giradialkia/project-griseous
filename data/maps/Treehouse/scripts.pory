@@ -1,0 +1,47 @@
+raw `
+Treehouse_MapScripts::
+	.byte 0
+
+Treehouse_TCG::
+	lockall
+	msgbox Treehouse_TCG_Text
+	releaseall
+	return
+
+Treehouse_Generator::
+	lockall
+	msgbox Treehouse_Generator_Text
+	releaseall
+	return
+
+Treehouse_FoongusLamp::
+	lockall
+	msgbox Treehouse_FoongusLamp_Text
+	releaseall
+	return
+
+Treehouse_Gamecube::
+	lockall
+	msgbox Treehouse_Gamecube_Text
+	releaseall
+	return
+
+Treehouse_Gamecube_Text:
+	.string "It's your old Nintendo GameCube.\pIs there time for a quick game \nof Smash Bros.?$"
+
+Treehouse_TCG_Text:
+	.string "It's your Pokémon Trading Cards.\p"
+	.string "They should be safe here -\n"
+	.string "only you and Navy visit the treehouse.$"
+
+Treehouse_Generator_Text:
+	.string "You snuck this generator from\n"
+	.string "the farm.\l" 
+	.string "It was broken.\p"
+	.string "But you and Navy fixed it, and\n"
+	.string "now it runs on pieces of Mareep wool!$"
+
+Treehouse_FoongusLamp_Text:
+	.string "Its Navy's old Foongus night-light.\p"
+	.string "Not sure how it still has any battery..!$"
+`

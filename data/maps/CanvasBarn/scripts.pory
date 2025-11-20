@@ -1,0 +1,9 @@
+mapscripts CanvasBarn_MapScripts {}
+
+script CanvasBarn_ToggleGate {
+    lock
+    msgbox (format("The gate is stuck..."))
+    release
+    end
+
+}

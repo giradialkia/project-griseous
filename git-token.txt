@@ -1,0 +1,6 @@
+Git token:
+
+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
+
+FallRise key:
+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

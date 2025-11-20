@@ -1,0 +1,37 @@
+raw `
+CanvasCross_MapScripts::
+	.byte 0
+
+CanvasCross_RivalHouseSign::
+	lockall
+	msgbox CanvasCross_RivalHouseSign_Text_0
+	releaseall
+	return
+
+
+CanvasCross_RivalHouseSign_Text_0:
+	.string "Navy's House$"
+
+CanvasCross_EventScript_LocationSign::
+	msgbox CanvasCross_Text_LocationSign, MSGBOX_SIGN
+	end
+
+CanvasCross_EventScript_LocationSign2::
+	msgbox CanvasCross_Text_LocationSign2, MSGBOX_SIGN
+	end
+
+CanvasCross_Text_LocationSign:
+	.string "… … …\p"
+	.string "The sign is old and faded…\n"
+	.string "It's difficult to read…\p"
+	.string "Canvas Cross\p"
+	.string "“Make your mark,\n"
+	.string "no matter your path!”$"
+
+CanvasCross_Text_LocationSign2:
+	.string "Canvas Cross\p"
+	.string "{RIGHT_ARROW} Marble Road\n"
+	.string "{LEFT_ARROW} Teal Path\p"
+	.string "{UP_ARROW} Brush Valley\n"
+	.string "{DOWN_ARROW} Tessel Road$"
+	`

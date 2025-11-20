@@ -1,0 +1,49 @@
+mapscripts MARBLE_ROAD_MapScripts {}
+
+script EagerMarbleCamper3{
+    lock
+    applymovement(LOCALID_EAGER_SCOUT, EagerScoutApproach3)
+    waitmovement(0)
+    msgbox("Whoa, whoa! What's the hurry?")
+    releaseall
+}
+
+movement EagerScoutApproach3{
+    walk_up * 3
+}
+
+script EagerMarbleCamper2{
+    lock
+    applymovement(LOCALID_EAGER_SCOUT, EagerScoutApproach2)
+    waitmovement(0)
+    msgbox("Whoa, whoa! What's the hurry?")
+    releaseall
+}
+
+movement EagerScoutApproach2{
+    walk_up * 2
+}
+
+script EagerMarbleCamper1{
+    lock
+    applymovement(LOCALID_EAGER_SCOUT, EagerScoutApproach1)
+    waitmovement(0)
+    msgbox("Whoa, whoa! What's the hurry?")
+    releaseall
+}
+
+movement EagerScoutApproach1{
+    walk_up * 1
+}
+
+script EagerMarbleCamper{
+    lock
+    applymovement(LOCALID_EAGER_SCOUT, EagerScoutApproach)
+    waitmovement(0)
+    msgbox("Whoa, whoa! What's the hurry?")
+    releaseall
+}
+
+movement EagerScoutApproach{
+    face_up
+}

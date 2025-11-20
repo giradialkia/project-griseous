@@ -1,0 +1,9 @@
+mapscripts BeigeTown_MapScripts {}
+
+script BeigeTown_VahnTest {
+    lock
+    faceplayer
+    msgbox (format("Yes, what is it child? I'm a little busy."))
+    release
+    end   
+}

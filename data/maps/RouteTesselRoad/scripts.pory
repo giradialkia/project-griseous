@@ -1,0 +1,29 @@
+mapscripts RouteTesselRoad_MapScripts {}
+
+script TesselRoadSign_1 {
+    lock
+    msgbox(format("Tessel Road\n"
+                "{LEFT_ARROW}Teal Woodlands (S) ahead." ))
+    release
+}
+
+script TesselRoadSign_2 {
+    lock
+    msgbox(format("{UP_ARROW} Teal Woodlands\n"
+           "{DOWN_ARROW} Beige Town" ))
+    release
+}
+
+script ScaredYoungster {
+    lock
+    faceplayer
+    msgbox(format("See these ledges?\l You can jump over them as a shortcut\n back to Canvas Cross.\l ... \p It's pretty scary, though."))
+    release
+}
+
+script Commuter {
+    lock
+    faceplayer
+    msgbox(format("I'm on my way to work in the Marble Mine.\l The country air sets me up for a great\l day's work!"))
+    release
+}
